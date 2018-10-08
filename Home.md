@@ -52,8 +52,6 @@ Tutorial de ferramentas e plataformas para o bootcamp de Data Science & Machine 
 
 * Clique em Environments no menu localizado no canto esquerdo
 
-  ![Menu Environments do Anaconda Navigator](https://github.com/somostera/tera-dsc-abr2018/blob/master/wiki/images/anaconda_navigator_2.png)
-
 * Agora clique no botão "Import" e selecione o arquivo tera-out2018.yml dentro do repositório que você fez clone no passo 2. Dê um nome fácil de identificar, como Tera
 
   ![Importando Environment do repositório pelo Anaconda Navigator](https://github.com/somostera/tera-datascience-out2018/blob/master/wiki/images/anaconda_navigator_3.png)
