@@ -22,7 +22,7 @@ Tutorial de ferramentas e plataformas para o bootcamp de Data Science & Machine 
 
 * Em seguida, clique na aba "URL", digite o endereço do nosso repositório e clique em "Clone":
 
-  `https://github.com/somostera/tera-data-science-jul2018.git`
+  `https://github.com/somostera/tera-datascience-out2018.git`
 
   ![Clone de repositório do Github Desktop](https://github.com/somostera/tera-datascience-out2018/blob/master/wiki/images/github_desktop_3.png)
 
@@ -54,7 +54,7 @@ Tutorial de ferramentas e plataformas para o bootcamp de Data Science & Machine 
 
   ![Menu Environments do Anaconda Navigator](https://github.com/somostera/tera-dsc-abr2018/blob/master/wiki/images/anaconda_navigator_2.png)
 
-* Agora clique no botão "Import" e selecione o arquivo tera-jul2018.yml dentro do repositório que você fez clone no passo 2. Dê um nome fácil de identificar, como Tera
+* Agora clique no botão "Import" e selecione o arquivo tera-out2018.yml dentro do repositório que você fez clone no passo 2. Dê um nome fácil de identificar, como Tera
 
   ![Importando Environment do repositório pelo Anaconda Navigator](https://github.com/somostera/tera-datascience-out2018/blob/master/wiki/images/anaconda_navigator_3.png)
 
